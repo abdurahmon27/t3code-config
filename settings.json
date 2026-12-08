@@ -1,0 +1,24 @@
+{
+  "defaultModelSelection": {
+    "instanceId": "claudeAgent",
+    "model": "claude-opus-5-5"
+  },
+  "projectSettingsFolded": true,
+  "idleCompaction": "onReturn",
+  "defaultTheme": "gruvbox-material",
+  "defaultAppearance": "dark",
+  "providerInstances": {
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "displayName": "Abdurahmon's",
+      "enabled": true,
+      "config": {
+        "binaryPath": "claude",
+        "homePath": "",
+        "customModels": [],
+        "launchArgs": "",
+        "autoCompactWindow": ""
+      }
+    }
+  }
+}
